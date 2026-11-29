@@ -1,0 +1,4 @@
+AVANÇA DU — DIRETOR DE ESCOLA
+
+Extraia todos os arquivos na mesma pasta e abra index.html. Para GitHub Pages, envie index.html e todos os arquivos imagens-XX.js juntos, na raiz de um repositório separado ou em uma pasta própria. Cada arquivo tem menos de 25 MB. Não envie o ZIP como site. Os dados de estudo são salvos neste navegador, separadamente da versão da Laís. As imagens originais são preservadas. Não é necessário internet para estudo local; links oficiais precisam de conexão.
+O acervo é o mesmo catálogo preliminar anterior, com 3 itens exclusivos de supervisão retirados. A aderência fina ao cargo não foi reavaliada nesta adaptação.
